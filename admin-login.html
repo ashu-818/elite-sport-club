@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11243f">
+  <title>Admin access | Elite Sports Club</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css-only.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+  <div id="app" class="app-shell">
+    <section id="view-auth" class="view auth-view" data-view="auth">
+      <div class="auth-layout">
+        <div class="auth-aside">
+          <a class="brand brand-light" href="index.html"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span><strong>ELITE</strong><small>SPORTS CLUB</small></span></a>
+          <div><p class="eyebrow">Club portal</p><h1 id="auth-aside-title">Keep the whole club in play.</h1><p id="auth-aside-copy">A clear command centre for club administrators.</p></div>
+          <div class="auth-aside-foot"><span>CLUB MANAGEMENT</span><span>CLOUD ACCOUNTS</span></div>
+        </div>
+        <div class="auth-panel">
+          <a class="back-link" href="index.html">← Back to home</a>
+          <div id="auth-content"><form class="auth-form" id="login-form"><p class="eyebrow">Administrator gateway</p><h2>Enter the console.</h2><p>Use your administrator account to access club operations.</p><div class="form-field"><label for="login-id">Administrative email <span class="required">*</span></label><input id="login-id" name="id" required="" autocomplete="username"><span class="field-error"></span></div><div class="form-field"><label for="login-password">Password <span class="required">*</span></label><div class="input-wrap"><input id="login-password" name="password" type="password" required=""><button type="button" class="toggle-password" aria-label="Show password">◉</button></div><span class="field-error"></span></div><a class="button button-dark" href="admin-overview.html">Open admin console <span>↗</span></a><p class="auth-switch">Trainee access? <a href="trainee-login.html">Return to trainee login</a></p></form></div>
+        </div>
+      </div>
+    </section>
+  </div>
+  
+<script type="module" src="js/auth.js"></script>
+</body>
+</html>

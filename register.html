@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11243f">
+  <title>Trainee registration | Elite Sports Club</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css-only.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+  <div id="app" class="app-shell">
+    <section id="view-auth" class="view auth-view" data-view="auth">
+      <div class="auth-layout">
+        <div class="auth-aside">
+          <a class="brand brand-light" href="index.html"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span><strong>ELITE</strong><small>SPORTS CLUB</small></span></a>
+          <div><p class="eyebrow">Club portal</p><h1 id="auth-aside-title">Your next chapter starts here.</h1><p id="auth-aside-copy">Create a trainee profile and keep your training journey in view.</p></div>
+          <div class="auth-aside-foot"><span>CLUB MANAGEMENT</span><span>CLOUD ACCOUNTS</span></div>
+        </div>
+        <div class="auth-panel">
+          <a class="back-link" href="index.html">← Back to home</a>
+          <div id="auth-content"><form class="auth-form" id="registration-form"><p class="eyebrow">Trainee registration</p><h2>Start moving.</h2><p>Set up your club profile. Your progress will be saved to your trainee account.</p><div class="form-grid"><div class="form-field"><label for="reg-name">Full name <span class="required">*</span></label><input id="reg-name" name="name" required="" autocomplete="name"><span class="field-error"></span></div><div class="form-field"><label for="reg-email">Email address <span class="required">*</span></label><input id="reg-email" name="email" type="email" required="" autocomplete="email"><span class="field-error"></span></div><div class="form-field"><label for="reg-phone">Contact number <span class="required">*</span></label><input id="reg-phone" name="phone" inputmode="numeric" required=""><span class="field-error"></span></div><div class="form-field"><label for="reg-age">Age or date of birth</label><input id="reg-age" name="age" placeholder="Optional"></div><div class="form-field"><label for="reg-sport">Preferred sport <span class="required">*</span></label><select id="reg-sport" name="sport" required=""><option value="">Select a category</option><option value="Kabaddi">Kabaddi</option><option value="Cricket">Cricket</option><option value="Badminton">Badminton</option><option value="Fitness &amp; Gym">Fitness &amp; Gym</option><option value="Zumba &amp; Cardio">Zumba &amp; Cardio</option><option value="Athletic Training">Athletic Training</option></select><span class="field-error"></span></div><div class="form-field"><label for="reg-plan">Membership plan <span class="required">*</span></label><select id="reg-plan" name="planId" required=""><option value="">Select a plan</option><option value="PLN-001">Momentum · ₹499</option><option value="PLN-002">Performance · ₹699</option><option value="PLN-003">Elite Season · ₹999</option></select><span class="field-error"></span></div><div class="form-field"><label for="reg-password">Password <span class="required">*</span></label><div class="input-wrap"><input id="reg-password" name="password" type="password" minlength="8" required=""><button type="button" class="toggle-password" aria-label="Show password">◉</button></div><span class="field-error"></span></div><div class="form-field"><label for="reg-confirm">Confirm password <span class="required">*</span></label><input id="reg-confirm" name="confirm" type="password" required=""><span class="field-error"></span></div></div><label class="check-field"><input type="checkbox" name="terms" required=""> <span>I understand this is a static demo, not a secure production account.</span></label><a class="button button-primary">Create trainee profile <span>↗</span></a><p class="auth-switch">Already registered? <a href="trainee-login.html">Sign in</a></p></form></div>
+        </div>
+      </div>
+    </section>
+  </div>
+  
+<script type="module" src="js/auth.js"></script>
+</body>
+</html>

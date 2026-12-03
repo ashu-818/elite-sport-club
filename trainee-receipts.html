@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11243f">
+  <title>Payment receipts | Elite Sports Club</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css-only.css">
+</head>
+<body>
+  <input type="checkbox" id="theme-toggle" class="ui-toggle">
+  <a class="skip-link" href="#app">Skip to content</a>
+  <div id="app" class="app-shell">
+    <section id="view-trainee" class="view app-view" data-view="trainee">
+      <div class="dashboard-layout">
+        <input type="checkbox" id="sidebar-toggle" class="ui-toggle">
+        <aside class="app-sidebar trainee-sidebar" id="trainee-sidebar"><a class="brand" href="trainee-overview.html"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span><strong>ELITE</strong><small>SPORTS CLUB</small></span></a><span class="sidebar-label">MY SPACE</span><nav class="side-nav"><a href="trainee-overview.html"><span>▦</span>Overview</a><a class="active" href="trainee-receipts.html"><span>₹</span>Payment receipts</a><a href="trainee-profile.html"><span>◎</span>Profile settings</a></nav><div class="sidebar-bottom"><p class="sidebar-note">Club portal<br>Static demo · sample data.</p><a class="side-nav button" href="index.html" style="color:#fff">↪ &nbsp; Log out</a></div></aside>
+        <div class="dashboard-main">
+          <header class="dashboard-header"><label for="sidebar-toggle" class="icon-button sidebar-toggle" aria-label="Open dashboard navigation">☰</label><div><p class="eyebrow" id="trainee-breadcrumb">TRAINEE SPACE / RECEIPTS</p><h1 id="trainee-page-title">Payment receipts</h1></div><div class="header-actions"><label for="theme-toggle" class="icon-button" aria-label="Toggle theme">◐</label><a class="profile-chip" href="trainee-profile.html"><span class="user-avatar">A</span><span>Arjun Mehta</span><span>⌄</span></a></div></header>
+          <div id="trainee-content"><div class="dashboard-content"><div class="module-title"><div><h2>Payment receipts</h2><p>Native print-to-PDF is available for every recorded payment.</p></div><a class="button button-outline" href="trainee-overview.html">← Overview</a></div><div class="panel"><div class="mini-list-item"><span><strong>RCT-2001</strong><small>18 Jul 2026 · Paid</small></span><span><strong>₹699</strong> <a class="table-action" href="#receipt-modal">Open receipt</a></span></div></div></div></div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <div id="receipt-modal" class="modal-backdrop">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="receipt-modal-title">
+    <div class="modal-head"><h2 id="receipt-modal-title">Payment receipt</h2><a class="modal-close" href="#" aria-label="Close dialog">×</a></div>
+    <div class="modal-body"><article class="receipt"><div class="receipt-head"><div><p class="eyebrow">Elite Sports Club</p><h2>Membership receipt</h2></div><div class="receipt-status">● Paid<small>Receipt RCT-2001</small></div></div><div class="receipt-meta"><div><small>Transaction ID</small><strong>TXN-2001</strong></div><div><small>Issue date</small><strong>02 Dec 2026</strong></div><div><small>Member</small><strong>Arjun Mehta · MEM-1001</strong></div><div><small>Membership</small><strong>Performance · Quarterly</strong></div><div><small>Payment date</small><strong>18 Jul 2026</strong></div><div><small>Payment method</small><strong>UPI</strong></div></div><div class="receipt-total"><span>Amount paid</span><strong>₹699</strong></div></article></div>
+    <div class="modal-actions"><a class="button button-outline" href="data/receipt-RCT-2001.txt" download>↓ Text receipt</a><a class="button button-primary" href="receipt.html" target="_blank" rel="noopener">Print / save PDF</a></div>
+  </div>
+</div>
+</body>
+</html>
